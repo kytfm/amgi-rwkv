@@ -23,7 +23,7 @@
 Amgi RWKV is an unofficial, Anki-compatible iOS app for studying with RWKV scheduling on the device itself. The models predict how well you remember each card and decide what to show next, with no server involved. Your collection stays offline-first and syncs through a self-hosted Anki-compatible sync server. It is a modified version of [Amgi](https://github.com/antigluten/amgi) and a personal research project, built to see how RWKV scheduling holds up in everyday study.
 
 > [!IMPORTANT]
-> In the latest commit, AnkiWeb server access has been removed from this fork. Although AnkiWeb sync support exists in earlier commits and in the upstream `antigluten/amgi` repository, re-enabling AnkiWeb access is not supported or endorsed here because this project has not received explicit permission from AnkiWeb's operators (Ankitects and AnkiHub). This fork only supports self-hosted Anki-compatible sync servers.
+> AnkiWeb sync support exists in the upstream `antigluten/amgi` repository.
 
 [Upstream discussion](https://github.com/antigluten/amgi/issues/12)
 
